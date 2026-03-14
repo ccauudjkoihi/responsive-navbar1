@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" />
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li onclick=hideSideBar() class="colse"><a href="#"><span class="material-symbols-outlined">close</span></a></li>
+            <li class="HideOnDesktop"><a href="#">home</a></li>
+            <li class="HideOnDesktop"><a href="#">about me</a></li>
+            <li class="HideOnDesktop"><a href="#">projects</a></li>
+            <li class="HideOnDesktop"><a href="#">services</a></li>
+            <li class="HideOnDesktop"><a href="#">contact</a></li>
+        </ul>
+        <ul>
+            <li><a href="#">mohammed</a></li>
+            <li class="HideOnMobile"><a href="#">home</a></li>
+            <li class="HideOnMobile"><a href="#">about me</a></li>
+            <li class="HideOnMobile"><a href="#">projects</a></li>
+            <li class="HideOnMobile"><a href="#">services</a></li>
+            <li class="HideOnMobile"><a href="#">contact</a></li>
+            <li class="HideOnDesktop" onclick=showSideBar()><a href="#"><span class="material-symbols-outlined">menu</span></a></li>
+        </ul>
+    </nav>
+    <script src="script.js" ></script>
+    <script src="script.js" type="module"></script>
+</body>
+</html>
